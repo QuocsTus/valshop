@@ -1,0 +1,43 @@
+.menuLine {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid #374151;
+}
+
+.menuLabelWrap {
+    display: flex;
+    flex: 1;
+    align-items: flex-end;
+}
+
+.menuLabelWrap::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px dashed var(--color-primary);
+    margin: 0 0.5rem; /* Tạo khoảng trống giữa Label và Value */
+    transform: translateY(-8px);
+}
+
+.dropdownMenu {
+    /* display: block; */
+    @apply flex items-center;
+}
+
+.dropdownMenu::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+
+    /* Đặt vị trí chính xác: Ngay dưới liên kết */
+    top: 100%; /* Bắt đầu ngay dưới liên kết (a) */
+
+    /* Chiều cao của vùng an toàn (khoảng trống chết) */
+    height: 50px; /* Điều chỉnh giá trị này (10px, 8px, ...) */
+
+    /* Đảm bảo nó không bị phần tử khác che mất */
+    z-index: 50;
+    background-color: rgba(255, 0, 0, 0.1);
+}

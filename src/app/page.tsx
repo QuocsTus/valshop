@@ -2,7 +2,8 @@ import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import MenuSetDelivery from '@/components/MenuSetDelivery';
 import PackageMenu from '@/components/PackageMenu';
-// import Footer from '../components/Footer';
+import MoreService from  '@/components/MoreService'
+import Footer from '../components/Footer';
 // import ChatApp from '../components/ChatApp';
 // import { ChatProvider } from '../contexts/ChatContext';
 
@@ -20,8 +21,11 @@ export default function Home() {
                 <section id="packageMenu">
                     <PackageMenu />
                 </section>
+                <section id="packageMenu">
+                    <MoreService />
+                </section>
             </main>
-            {/* <Footer /> */}
+            <Footer />
         </div>
     );
 }
